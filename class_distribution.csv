@@ -1,0 +1,9 @@
+class,count
+Benign,3885681
+DDoS,693790
+DoS,223563
+Botnet,82374
+Bruteforce,58144
+Infiltration,53464
+Webattack,1699
+Portscan,1285
